@@ -45,7 +45,7 @@ This repository contains the solutions developed for the backend assessment. The
 
 5. Open the API documentation:
    ```
-   http://127.0.0.1:8000/docs
+   http://127.0.0.1:8000
    ```
 
 ## Repository
